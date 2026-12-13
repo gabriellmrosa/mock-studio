@@ -170,7 +170,6 @@ const copy: AppCopy = {
   dismissSnackbar: "Dismiss notice",
   desktopOnlyTitle: "Desktop only",
   desktopOnlyBody: "Desktop only body {size}",
-  desktopOnlyHint: "Desktop only hint",
   creditsAuthor: "Author",
   creditsCloseButton: "Close credits",
   creditsDescription: "for 3D models",

@@ -27,6 +27,24 @@ export type PatchNote = {
 
 export const PATCH_NOTES: PatchNote[] = [
   {
+    date: "2026-12-13",
+    version: "3.7.4",
+    items: [
+      {
+        title: {
+          "pt-BR": "Aviso de tela mínima mais limpo",
+          "en-US": "Cleaner desktop-only notice",
+        },
+        description: {
+          "pt-BR":
+            "A tela de aviso para janelas menores que 1200 × 520 px ficou mais enxuta, sem texto redundante e com melhor hierarquia visual.",
+          "en-US":
+            "The notice shown on viewports smaller than 1200 × 520 px is now more compact, with shorter copy and clearer visual hierarchy.",
+        },
+      },
+    ],
+  },
+  {
     date: "2026-11-26",
     version: "3.7.3",
     items: [

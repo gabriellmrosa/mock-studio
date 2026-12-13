@@ -308,7 +308,7 @@ export default function Home() {
     orbit: CameraOrbit | null;
   }>({ distanceRange: null, orbit: null });
   const copy = APP_COPY[locale];
-  const minViewportLabel = `${MIN_DESKTOP_WIDTH} x ${MIN_DESKTOP_HEIGHT} px`;
+  const minViewportLabel = `${MIN_DESKTOP_WIDTH}\u00A0×\u00A0${MIN_DESKTOP_HEIGHT}\u00A0px`;
   const selectedObject =
     sceneObjects.find((object) => object.id === selectedObjectId) ??
     sceneObjects[0] ??
@@ -2507,7 +2507,6 @@ export default function Home() {
           <p className="desktop-only-body">
             {copy.desktopOnlyBody.replace("{size}", minViewportLabel)}
           </p>
-          <p className="desktop-only-hint">{copy.desktopOnlyHint}</p>
         </div>
       </section>
     </>

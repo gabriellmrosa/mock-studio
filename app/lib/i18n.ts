@@ -319,7 +319,6 @@ export type AppCopy = {
   dismissSnackbar: string;
   desktopOnlyTitle: string;
   desktopOnlyBody: string;
-  desktopOnlyHint: string;
   uploadImageError: string;
   creditsLabel: string;
   creditsDescription: string;
@@ -663,10 +662,8 @@ export const APP_COPY: Record<Locale, AppCopy> = {
       "Foto exportada com sucesso. Confira a pasta Downloads.",
     photoExportError: "Não foi possível exportar a foto. Tente novamente.",
     dismissSnackbar: "Fechar aviso",
-    desktopOnlyTitle: "Disponível apenas em desktop",
-    desktopOnlyBody:
-      "Este app roda apenas em desktop ou notebook com janela de no mínimo {size}.",
-    desktopOnlyHint: "Abra em uma tela maior ou aumente a janela do navegador.",
+    desktopOnlyTitle: "Apenas em desktop",
+    desktopOnlyBody: "Funciona em telas a partir de {size}.",
     uploadImageError: "Este navegador não consegue abrir essa imagem. Use PNG, JPEG ou WebP — fotos HEIC do iPhone abrem só no Safari; em outro navegador, converta antes.",
     creditsLabel: "CRÉDITOS",
     creditsDescription: "dos modelos 3D",
@@ -1073,9 +1070,7 @@ export const APP_COPY: Record<Locale, AppCopy> = {
     photoExportError: "Could not export the photo. Please try again.",
     dismissSnackbar: "Dismiss notice",
     desktopOnlyTitle: "Desktop only",
-    desktopOnlyBody:
-      "This app works only on desktop or laptop screens with a minimum viewport of {size}.",
-    desktopOnlyHint: "Open it on a larger screen or make the browser window bigger.",
+    desktopOnlyBody: "Works on screens of {size} or larger.",
     uploadImageError: "This browser can't open that image. Use PNG, JPEG or WebP — iPhone HEIC photos only open in Safari; elsewhere, convert them first.",
     creditsLabel: "CREDITS",
     creditsDescription: "for 3D models",
