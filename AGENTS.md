@@ -26,21 +26,19 @@ npm run build        # build de produção
 
 **Pronto** quer dizer: testes, `tsc` e eslint passando, e a mudança vista
 funcionando no navegador, com print para o usuário quando é visual. Antes de
-levar para a `main`, também `npm run build`.
+publicar (`git push`), também `npm run build`.
 
 ## Fluxo de trabalho
 
 - **Idioma:** conversa com o usuário, este arquivo e comentários de código em
   pt-BR. O README, o `docs/open-work.md` e as mensagens de commit são em inglês.
-- **Branch:** o trabalho é na `motion-timeline`, que é **só local** — não
-  apagar, e não enviar ao GitHub (desde 2026-11, o remoto tem só a `main`).
-  Conferir `git branch --show-current` antes de cada commit: o usuário faz
-  checkout da `main` para dar push, e um commit já caiu direto nela e foi
-  publicado.
-- **`main`:** só recebe fast-forward, quando o usuário pede para publicar:
-  `git checkout main && git merge --ff-only motion-timeline`, e voltar para a
-  `motion-timeline`. **O push é sempre do usuário, e só da `main`**
-  (`git push --follow-tags origin main`).
+- **Branch:** o trabalho do dia a dia é direto na `main` (o remoto tem só a
+  `main`). Conferir `git branch --show-current` antes de cada commit. Para
+  experimentos grandes ou arriscados que não devem ir no próximo push, abrir
+  uma branch local pontual e apagar depois do merge.
+- **Push:** é **sempre do usuário** (`git push --follow-tags origin main`),
+  nunca do agente. Como os commits ficam direto na `main`, só commitar quando
+  o usuário pedir e o trabalho estiver pronto para publicação.
 - **Commits:** só quando o usuário pede, e a história das decisões vive neles:
   o assunto diz o que mudou; o corpo diz **por quê**, o que foi medido e o que
   **não** foi conferido. Não há mais arquivo de decisões — o commit é o
@@ -86,9 +84,9 @@ linguagem de quem usa (ajuste fino e passos de outro commit ficam de fora) —
 mais nova ficar atrás do `package.json`. Nada avisa o usuário de que há versão
 nova: só vê quem abre o modal.
 
-**Publicação:** o usuário é quem decide quando documentar/commitar e executa os
-comandos ao redor do push (merge na `main`, `git push --follow-tags origin main`,
-etc.); ao terminar os commits, o agente passa os comandos prontos para ele.
+**Publicação:** o usuário é quem decide quando documentar/commitar e executa o
+push (`git push --follow-tags origin main`); ao terminar os commits, o agente
+passa o comando pronto para ele.
 
 ## Antes de escrever código
 
